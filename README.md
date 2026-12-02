@@ -32,11 +32,11 @@ O projeto foi criado a partir do template `blank` (JavaScript) do Expo e organiz
 git clone [https://github.com/Rafa-Dev21/assista-plus-mobile.git](https://github.com/Rafa-Dev21/assista-plus-mobile.git)
 cd assista-plus-mobile
 
-*npm install*
+𝗻𝗽𝗺 𝗶𝗻𝘀𝘁𝗮𝗹𝗹
 
 # Para rodar no Android
-*npm run android*
+𝗻𝗽𝗺 𝗿𝘂𝗻 𝗮𝗻𝗱𝗿𝗼𝗶𝗱
 
 # Para rodar no iOS (apenas macOS)
-*npm run ios*
+𝗻𝗽𝗺 𝗿𝘂𝗻 𝗶𝗼𝘀
 
