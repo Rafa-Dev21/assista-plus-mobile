@@ -29,7 +29,7 @@ O projeto foi criado a partir do template `blank` (JavaScript) do Expo e organiz
 
 ## ⚙️ Como Instalar e Rodar o Projeto
 
-git clone [https://github.com/Rafa-Dev21/assista-plus-mobile.git](https://github.com/Rafa-Dev21/assista-plus-mobile.git)
+git clone [https://github.com/Rafa-Dev21/assista-plus-mobile.git]
 cd assista-plus-mobile
 
 𝗻𝗽𝗺 𝗶𝗻𝘀𝘁𝗮𝗹𝗹
